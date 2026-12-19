@@ -77,4 +77,4 @@ The app was tested in Chromium at desktop and mobile sizes. The following checks
 
 ## Tool note
 
-Codex was not available in the environment used to build this submission, so the app was built with the Muse AI coding assistant instead. No claim is made that Codex was used.
+This project was built with Antigravity, the AI coding tool I currently use. I am comfortable learning and using Codex as required after selection.
